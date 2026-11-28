@@ -40,9 +40,9 @@ export default function Hero() {
               id="hero-title"
               className="mt-6 animate-rise font-display text-display-2xl font-medium tracking-[-0.03em] text-white [animation-delay:80ms] [text-shadow:0_2px_24px_rgb(7_13_36/0.35)]"
             >
-              Specialist care with the{' '}
+              Comprehensive medical care for{' '}
               <span className="relative whitespace-nowrap text-brand-200">
-                <em className="italic">attention</em>
+                <em className="italic">all, </em>
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 300 16"
@@ -52,7 +52,7 @@ export default function Hero() {
                   <path d="M3 11C80 3 210 2 297 9" stroke="currentColor" strokeWidth="4" strokeLinecap="round" fill="none" />
                 </svg>
               </span>{' '}
-              every patient deserves.
+              Pediatric to geriatric and all in between.
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl animate-rise text-lead text-white/80 [animation-delay:160ms]">

@@ -1,13 +1,14 @@
 export const staffGroups = {
   leadership: 'Leadership',
   medical: 'Medical team',
+  clinical: 'Clinical Support & Allied Health',
   support: 'Administration & support',
 }
 
 export const staffMembers = [
   {
     slug: 'tony-bosun',
-    name: 'Otunba (Dr) Ogundipe Tony Bosun',
+    name: 'Otunba (Dr) Tony Bosun Ogundipe',
     position: 'CMD, Evolution Group of Company',
     group: 'leadership',
     photo: 'Dr_Tony_Bosun_this_image_as_cmd.jpeg',
@@ -16,7 +17,7 @@ export const staffMembers = [
   },
   {
     slug: 'salami',
-    name: 'Mr Salami',
+    name: 'Mr Salami Babatunde',
     position: 'Manager, Evolution Group of Company',
     group: 'leadership',
     photo: 'Dr_Salami.jpeg',
@@ -33,19 +34,36 @@ export const staffMembers = [
   {
     slug: 'cynthia-iwuji',
     name: 'Dr Cynthia Iwuji',
+    position: 'Medical Officer',
     group: 'medical',
     photo: 'Dr_Cynthia_Iwuji.jpeg',
     focus: { x: 45, y: 13, zoom: 2.8 },
   },
   {
     slug: 'matron-eo',
-    name: 'Matron E.O',
+    name: 'Eunice Okiroro O.',
     position: 'Head of Nursing Department',
     department: 'Nursing',
     group: 'medical',
     photo: 'Matron_E_O.jpeg',
     focus: { x: 48, y: 10, zoom: 1.3 },
     bookable: false,
+  },
+  {
+    slug: 'esther-okeo',
+    name: 'Esther Ejiro Okeo',
+    position: 'Pharmacy Technician',
+    group: 'clinical',
+    photo: 'Esther_Ejiro.jpeg',
+    focus: { x: 50, y: 26 },
+  },
+  {
+    slug: 'emmanuel-ayodeji',
+    name: 'Emmanuel Olusegun Ayodeji',
+    position: 'Laboratory Scientist',
+    group: 'clinical',
+    photo: 'Emmanuel_Olusegun.jpeg',
+    focus: { x: 60, y: 24, zoom: 1.15 },
   },
   {
     slug: 'catherine-adebiaye',
@@ -56,14 +74,6 @@ export const staffMembers = [
     focus: { x: 52, y: 34 },
   },
   {
-    slug: 'esther-okeo',
-    name: 'Esther Ejiro Okeo',
-    position: 'Pharmacy Technician',
-    group: 'support',
-    photo: 'Esther_Ejiro.jpeg',
-    focus: { x: 50, y: 26 },
-  },
-  {
     slug: 'jimoh-murphy',
     name: 'Jimoh Ayinde Murphy',
     position: 'System Analyst',
@@ -72,10 +82,11 @@ export const staffMembers = [
     focus: { x: 57, y: 32, zoom: 1.2 },
   },
   {
-    slug: 'emmanuel-ayodeji',
-    name: 'Emmanuel Olusegun Ayodeji',
+    slug: 'safiyat-jummy',
+    name: 'Zakariya Safiyat Jummy',
+    position: 'Frontdesk/Administrative',
     group: 'support',
-    photo: 'Emmanuel_Olusegun.jpeg',
+    photo: 'safiyat_jummy.jpeg',
     focus: { x: 60, y: 24, zoom: 1.15 },
   },
 ]
