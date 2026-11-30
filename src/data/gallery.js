@@ -48,6 +48,19 @@ const entries = [
   ['poster-five-years-general-manager', 'posters', 'Five years anniversary poster featuring our General Manager', 1254, 1254],
   ['poster-five-years-cmd', 'posters', 'Five years anniversary poster featuring our CMD', 1280, 853],
   ['poster-five-years-staff', 'posters', 'Five years anniversary poster', 853, 1280],
+    ['new-week-greeting', 'community', 'Happy New Week greeting to our doctors, nurses and staff', 1254, 1254, { graphic: true }],
+  ['new-month-greeting', 'community', 'Happy New Month greeting to patients, staff and HMO partners', 1254, 1254, { graphic: true }],
+  ['independence-day-greeting', 'community', 'Happy Independence Day message from Evolution Hospital', 1254, 1254, { graphic: true }],
+  ['guests-with-banners', 'community', 'Two guests smiling beside Evolution Hospitals banners', 810, 1080],
+  ['team-group-photo-banners', 'community', 'Team members posing together in front of Evolution Hospitals banners', 1280, 960],
+  ['staff-blue-tshirts', 'community', 'Staff in matching blue Evolution Hospital T-shirts', 1080, 810],
+  ['team-outside-hospital', 'community', 'A large group in scrubs outside the hospital entrance', 1280, 960],
+  ['formal-portrait', 'community', 'Formal portrait', 960, 1280],
+  ['reception-services-banner', 'community', 'At the hospital reception beside our services banner', 960, 1280],
+  ['bls-rescue-breathing-practice', 'bls', 'Trainees practising rescue breaths and chest compressions during BLS training', 1280, 960],
+  ['bls-compressions-bag-mask', 'bls', 'Trainees practising chest compressions with a bag-valve mask', 1280, 960],
+    ['hospital-building-front', 'community', 'Front view of the Evolution Hospital building', 1000, 750],
+  ['hospital-building-side', 'community', 'Evolution Hospital building and entrance gate', 720, 631],
 ]
 
 export const galleryItems = entries.map(([id, category, caption, width, height, options = {}]) => ({

@@ -9,7 +9,8 @@ import { usePageMeta } from '../hooks/usePageMeta'
 import { departments } from '../data/departments'
 import { staffMembers } from '../data/doctors'
 import { hmoPartners } from '../data/insurance'
-import { heroImage } from '../data/media'
+import aboutImage800 from '../assets/images/about-hospital-800.webp'
+import aboutImage1280 from '../assets/images/about-hospital-1280.webp'
 import { getService, servicePath } from '../data/services'
 import { hospital, routes } from '../data/site'
 
@@ -22,6 +23,14 @@ const highlights = [
   { value: checkups.sections[0].items.length, label: 'Routine health check tests', to: servicePath(checkups.slug), icon: Activity },
   { value: hmoPartners.length, label: 'HMO partners, plus NHIA & Ilera Eko', to: routes.hmo, icon: ShieldCheck },
 ]
+
+const aboutImage = {
+  src: aboutImage1280,
+  srcSet: `${aboutImage800} 800w, ${aboutImage1280} 1280w`,
+  width: 1280,
+  height: 960,
+  alt: 'The Evolution Hospital building in Ikorodu, Lagos',
+}
 
 export default function About() {
   usePageMeta({
@@ -43,16 +52,16 @@ export default function About() {
           <Reveal className="lg:col-span-6">
             <figure className="rounded-4xl bg-white/60 p-2.5 shadow-lift ring-1 ring-white">
               <img
-                src={heroImage.src}
-                srcSet={heroImage.srcSet}
-                sizes="(min-width: 1024px) 600px, 100vw"
-                width={heroImage.width}
-                height={heroImage.height}
-                alt={heroImage.alt}
-                loading="lazy"
-                decoding="async"
-                className="aspect-4/3 w-full rounded-3xl object-cover object-[60%_45%]"
-              />
+  src={aboutImage.src}
+  srcSet={aboutImage.srcSet}
+  sizes="(min-width: 1024px) 600px, 100vw"
+  width={aboutImage.width}
+  height={aboutImage.height}
+  alt={aboutImage.alt}
+  loading="lazy"
+  decoding="async"
+  className="aspect-4/3 w-full rounded-3xl object-cover object-[60%_45%]"
+/>
               <figcaption className="flex items-center gap-2 px-3 pt-3 pb-1 text-sm text-ink-600">
                 <MapPin aria-hidden="true" className="size-4 shrink-0 text-brand-700" />
                 {hospital.fullAddress}

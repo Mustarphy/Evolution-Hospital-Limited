@@ -25,6 +25,7 @@ export const router = createBrowserRouter([
           { path: 'doctors', lazy: page(() => import('../pages/Doctors')) },
           { path: 'doctors/:doctorSlug', lazy: page(() => import('../pages/DoctorProfile')) },
           { path: 'gallery', lazy: page(() => import('../pages/Gallery')) },
+          { path: 'testimonials', lazy: page(() => import('../pages/Testimonials')) },
           { path: 'hmo', lazy: page(() => import('../pages/HMO')) },
           { path: 'contact', lazy: page(() => import('../pages/Contact')) },
           { path: 'appointment', lazy: page(() => import('../pages/Appointment')) },

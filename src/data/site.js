@@ -10,9 +10,8 @@ export const hospital = {
   ],
   email: 'evolutionhospitals@yahoo.com',
   phones: [
-    { display: '0901 350 9022', href: 'tel:+2349013509022' },
     { display: '0912 803 9517', href: 'tel:+2349128039517' },
-    { display: '0811 746 4954', href: 'tel:+2348117464954' },
+    { display: '0901 350 9022', href: 'tel:+2349013509022' },
   ],
 }
 
@@ -28,6 +27,7 @@ export const routes = {
   departments: '/departments',
   doctors: '/doctors',
   gallery: '/gallery',
+  testimonials: '/testimonials',
   hmo: '/hmo',
   contact: '/contact',
   appointment: '/appointment',
@@ -40,6 +40,7 @@ export const navigationLinks = [
   { label: 'Departments', to: routes.departments },
   { label: 'Our Doctors', to: routes.doctors },
   { label: 'Gallery', to: routes.gallery },
+  { label: 'Testimonials', to: routes.testimonials },
   { label: 'HMO', to: routes.hmo },
   { label: 'Contact', to: routes.contact },
 ]
